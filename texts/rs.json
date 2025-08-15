@@ -1,0 +1,13 @@
+{
+  "start_admin": "👋 Dobrodošao, admin! Koristi /link za kreiranje privatnih linkova ili /lang za promenu jezika bota.",
+  "start_user": "🔥 Hej, draga! Još samo korak do otključavanja našeg ekskluzivnog privatnog sadržaja. Klikni dole da se pridružiš kanalu 😘",
+  "join_channel": "Pridruži se kanalu",
+  "choose_lang": "🌐 Izaberi jezik:",
+  "link_prompt": "🗨️ Pošaljite objavu (tekst, medije ili album) da generišete privatni link.",
+  "link_created": "✅ Tvoj link je spreman:",
+  "link_expired": "🛑 Ova objava je obrisana od strane vlasnika.",
+  "link_deactivated": "🗑️ Link je deaktiviran.",
+  "deactivate_button": "❌ Deaktiviraj link",
+  "unlock_button": "🔐 Otključaj sadržaj",
+  "unlocking": "🔐 Dostava sadržaja..."
+}

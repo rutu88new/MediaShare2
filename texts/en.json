@@ -1,0 +1,13 @@
+{
+  "start_admin": "👋 Welcome, Admin! Use /link to create private links or /lang to change the bot language.",
+  "start_user": "🔥 Welcome, babe! You're just one step away from unlocking our exclusive private content. Tap below to join the channel 😘",
+  "join_channel": "Join Channel",
+  "choose_lang": "🌐 Choose your language:",
+  "link_prompt": "🗨️ Send the post (text, media, or album) to generate a private deep link.",
+  "link_created": "✅ Your link is ready:",
+  "link_expired": "🛑 This post has been deleted by the owner.",
+  "link_deactivated": "🗑️ Link has been deactivated.",
+  "deactivate_button": "❌ Deactivate Link",
+  "unlock_button": "🔐 Unlock Content",
+  "unlocking": "🔐 Delivering content..."
+}

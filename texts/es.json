@@ -1,0 +1,13 @@
+{
+  "start_admin": "👋 ¡Bienvenido, admin! Usa /link para crear enlaces privados o /lang para cambiar el idioma del bot.",
+  "start_user": "🔥 Hola, cariño! Estás a un paso de desbloquear nuestro contenido privado exclusivo. Toca abajo para unirte al canal 😘",
+  "join_channel": "Unirse al canal",
+  "choose_lang": "🌐 Elige tu idioma:",
+  "link_prompt": "🗨️ Envía la publicación (texto, medios o álbum) para generar un enlace privado.",
+  "link_created": "✅ Tu enlace está listo:",
+  "link_expired": "🛑 Esta publicación ha sido eliminada por el propietario.",
+  "link_deactivated": "🗑️ Enlace desactivado.",
+  "deactivate_button": "❌ Desactivar enlace",
+  "unlock_button": "🔐 Desbloquear contenido",
+  "unlocking": "🔐 Enviando contenido..."
+}
